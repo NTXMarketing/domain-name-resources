@@ -18,14 +18,6 @@ Use this page to help you:
 
 ---
 
-## Featured Resource
-
-### [ExpiredAuctions.com](https://www.expiredauctions.com/)
-
-Free ranked expired domain auction discovery, useful for daily scanning, newsletter-style picks, and finding investor-worthy auction opportunities.
-
----
-
 # Resource Directory
 
 ## Expired Domains, Auctions, and Drops

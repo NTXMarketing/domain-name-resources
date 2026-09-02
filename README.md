@@ -22,7 +22,7 @@ Use this page to help you:
 
 ## Expired Domains, Auctions, and Drops
 
-### [ExpiredAuctions.com](https://www.expiredauctions.com/)
+### [ExpiredAuctions.com](https://expiredauctions.com/)
 Free ranked expired domain auction discovery for finding investor-worthy opportunities.
 
 ### [ExpiredDomains.net](https://www.expireddomains.net/)
